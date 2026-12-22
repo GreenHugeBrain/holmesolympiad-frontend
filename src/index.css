@@ -1,0 +1,5 @@
+html, body { margin: 0; background: #eceeeb; }
+body { -webkit-text-size-adjust: 100%; }
+#root { min-height: 100vh; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
